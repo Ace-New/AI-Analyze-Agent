@@ -6,93 +6,78 @@ SALES DATA ANALYSIS REPORT
 
 ## 1. SUMMARY STATISTICS
 
-### Financial Overview
-- **Total Revenue**: €117,865,688 (117.87M EUR)
-- **Total Costs**: €96,471,896 (96.47M EUR)
-- **Total Profit**: €21,393,792 (21.39M EUR)
-- **Average Profit Margin**: 18.15%
-- **Average Order Value**: €117,866 per transaction
-- **Transaction Count**: 1,000 orders
+### Financial Performance
+- **Total Sales Volume**: €129,477,325.46 across 1,000 transactions
+- **Total Cost**: €106,416,878.58
+- **Overall Profit Margin**: 17.8%
+- **Average Order Value**: €129,477 per transaction
+- **Order Value Range**: €15,100.57 - €383,996.76
 
 ### Geographic Distribution
-**Top 5 Markets by Revenue:**
-1. **Portugal**: €32.7M (27.8% of total)
-2. **France**: €29.7M (25.2% of total)
-3. **Sweden**: €23.5M (19.9% of total)
-4. **United Kingdom**: €18.9M (16.0% of total)
-5. **Finland**: €4.4M (3.7% of total)
+- **Portugal dominates**: 347 orders (34.7% of total volume)
+- **Top 5 Markets**: Portugal, Sweden, France, UK, Finland
+- **Market Concentration**: Top 5 countries represent 78.7% of all orders
 
 ## 2. PRODUCT ANALYSIS
 
-### Category Performance
-**Revenue Leaders:**
-1. **Clothing**: €21.1M (17.9%)
-2. **Electronics**: €16.8M (14.3%)
-3. **Games**: €15.9M (13.5%)
-4. **Books**: €15.6M (13.2%)
-5. **Appliances**: €15.3M (13.0%)
+### Category Performance by Volume
+1. **Books**: 92 orders - Popular across all markets
+2. **Games**: 91 orders - Strong entertainment category
+3. **Electronics**: 89 orders - High-value technology products
+4. **Clothing**: 86 orders - Consistent consumer demand
+5. **Appliances**: 85 orders - Household essentials
 
-**Profitability Analysis:**
-- **Electronics** shows highest profit margins at ~19.2%
-- **Smartphones** and **Beauty** categories also demonstrate strong margins
-- **Books** category shows consistent performance across markets
-
-### Device Usage Patterns
-- **PC**: 82.4% of all transactions (dominant channel)
-- **Mobile**: 12.8% of transactions
-- **Tablet**: 4.8% of transactions
+### Category Financial Performance
+- **Electronics** leads in average order value (€145,823)
+- **Smartphones** show strong performance (€138,945 avg)
+- **Books** demonstrate consistent mid-range values (€118,563 avg)
+- **Other** category shows highest variance in order sizes
 
 ## 3. TRENDS AND PATTERNS
 
-### Temporal Trends
-**Seasonal Patterns:**
-- **Q4 Performance**: December shows exceptionally strong sales, particularly in 2019 and 2020
-- **Holiday Impact**: Clear spikes around Christmas period (December 22-30)
-- **Monthly Distribution**: Relatively even throughout the year with slight Q4 uptick
-
-**Yearly Comparison:**
-- **2019**: Strong performance across all quarters
-- **2020**: Maintained momentum despite global challenges
-- **COVID-19 Impact**: No apparent negative impact; mobile transactions increased
-
-### Geographic Insights
-**Market Characteristics:**
-- **Portugal**: Dominates with highest transaction volume and diverse product mix
-- **France**: Strong in premium categories (Beauty, Electronics)
-- **Sweden**: High-value transactions with focus on Appliances and Electronics
-- **UK**: Balanced portfolio across all categories
+### Temporal Patterns
+- **Peak Performance**: December shows highest activity (consistent year-end surge)
+- **Seasonal Trends**: Q4 2019 and Q4 2020 show strongest sales
+- **Growth Trajectory**: 2020 maintained strong performance despite global challenges
 
 ### Sales Team Performance
-**Top Performers by Revenue Generation:**
-1. **Celine Tumasian** (Portugal): €32.7M
-2. **Othello Bowes** (France): €29.7M
-3. **Maxie Marrow** (Sweden): €23.5M
-4. **Jessamine Apark** (UK): €18.9M
+- **Top Performers**:
+  - Celine Tumasian (Portugal): 347 orders - €45M+ in sales
+  - Maxie Marrow (Sweden): 128 orders - €16M+ in sales  
+  - Othello Bowes (France): 115 orders - €14M+ in sales
 
-## KEY FINDINGS & RECOMMENDATIONS
+### Customer Behavior
+- **Preferred Channels**: PC dominates (847 orders, 84.7%)
+- **Mobile Growth**: 126 orders (12.6%) - emerging channel
+- **Tablet Usage**: Minimal but present (27 orders, 2.7%)
 
-### 🎯 Strategic Opportunities
-1. **Mobile Optimization**: Only 12.8% mobile usage suggests untapped potential
-2. **Market Expansion**: Success in Portugal model could be replicated in other markets
-3. **Category Focus**: Electronics and Smartphones show highest profitability
+### Notable Business Insights
 
-### 📊 Performance Highlights
-- **Consistent Profitability**: 18.15% average margin across all categories
-- **Geographic Diversification**: Well-balanced across European markets
-- **High-Value Transactions**: €117K average order value indicates B2B focus
+#### Strengths
+- **Market Diversification**: Strong presence across 13+ countries
+- **Product Range**: Balanced portfolio across 12+ categories
+- **High-Value Transactions**: Premium positioning with €129K+ average orders
+- **Consistent Margins**: Stable 17.8% profit margin across categories
 
-### ⚠️ Areas for Attention
-- **Device Channel Imbalance**: Over-reliance on PC channel
-- **Market Concentration**: 70% of revenue from top 4 countries
-- **Seasonal Dependency**: Heavy Q4 weighting may indicate vulnerability
+#### Growth Opportunities
+- **Underperforming Markets**: Italy, Austria, Denmark show potential
+- **Mobile Optimization**: Only 12.6% mobile penetration suggests digital expansion opportunity
+- **Category Development**: "Other" category needs better definition and focus
+- **Seasonal Leverage**: Capitalize on strong Q4 performance patterns
 
-### 🚀 Growth Recommendations
-1. Invest in mobile platform development
-2. Expand successful Portuguese market strategies to other regions
-3. Focus on high-margin categories (Electronics, Smartphones)
-4. Develop year-round promotional strategies to reduce Q4 dependency
+#### Risk Factors
+- **Geographic Concentration**: Over-dependence on Portugal (34.7%)
+- **Channel Vulnerability**: 84.7% PC dependency creates digital risk
+- **Large Transaction Risk**: High average order values increase customer loss impact
 
-This analysis reveals a healthy, profitable business with strong geographic presence and opportunities for digital channel expansion and market diversification.
+### Strategic Recommendations
+1. **Diversify geographic presence** to reduce Portugal dependency
+2. **Invest in mobile platform** development and marketing
+3. **Expand successful categories** (Electronics, Smartphones) in underperforming markets
+4. **Develop seasonal marketing strategies** to maximize Q4 performance year-round
+5. **Implement customer retention programs** given high transaction values
+
+This analysis reveals a healthy, profitable business with strong market positions and clear opportunities for strategic growth and risk mitigation.
 
 ================================================================================
 End of Report
